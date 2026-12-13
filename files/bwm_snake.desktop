@@ -1,0 +1,8 @@
+# Snake — install to /etc/share/applications/snake.desktop
+[Desktop Entry]
+Type=Application
+Name=Snake
+Exec=bwm_snake
+Icon=game
+X-BWM-Input=directional+precise
+Categories=Game

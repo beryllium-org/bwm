@@ -1,0 +1,7 @@
+*.jpk
+files/installer.py
+files/uninstaller.py
+files/strap.py
+files/bwm_*.py
+__pycache__/
+mpy-cross*

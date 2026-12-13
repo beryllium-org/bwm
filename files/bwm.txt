@@ -1,0 +1,29 @@
+Usage: bwm
+BWM - Beryllium Window Manager.
+
+BWM starts in overview mode: the focused app's bitmap is scaled down to a
+centered preview, with a bar at the bottom. Fullscreen shows the same bitmap
+1:1. Only the launcher is spawned at boot; launch more from it. Each app runs
+as its own process with the input scheme it asked for.
+
+Chords (with a T-Deck keyboard, $ is the compose prefix):
+  $ + P (Ctrl-P)   enter the focused window / return to overview
+  $ + Q (Ctrl-Q)   close the focused app gracefully, in any mode
+  $ + Space        lock / unlock the display
+  Ctrl-C           forward Ctrl-C to the focused app (raw key ctrl_c)
+  wasd/hjkl/arrows move between windows in overview
+
+Apps shipped with BWM:
+  bwm_launcher  Application Launcher (the primary app; quitting it
+                exits BWM); lists Files, Help and System Status
+                first, then other entries alphabetically
+  bwm_files     file browser
+  bwm_dash      System Status: live battery/network/memory readout
+  bwm_snake     Snake: grid snake with apples, spikes and high scores
+  bwm_help      this help text
+
+Apps are discovered from /etc/share/applications/*.desktop files.
+See the package docs for the .desktop format and input schemes.
+
+BWM needs a virtual console exposing mode() and gui_group (tdeckVT-style).
+Without one it exits with a plain message and leaves the console untouched.

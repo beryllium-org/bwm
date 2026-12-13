@@ -1,0 +1,8 @@
+# System Status — install to /etc/share/applications/status.desktop
+[Desktop Entry]
+Type=Application
+Name=System Status
+Exec=bwm_dash
+Icon=status
+X-BWM-Input=none
+Categories=System

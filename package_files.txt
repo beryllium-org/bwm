@@ -1,0 +1,37 @@
+folder /bin/bwm
+folder /bin/bwm/bwm
+folder /etc/share
+folder /etc/share/applications
+file bwm.lja /bin/bwm.lja
+file bwm.py /bin/bwm/bwm.py
+file bwm.txt /bin/bwm/bwm.txt
+file bwm_files.py /bin/bwm/bwm_files.py
+file bwm_dash.py /bin/bwm/bwm_dash.py
+file bwm_snake.py /bin/bwm/bwm_snake.py
+file bwm_snake_state.py /bin/bwm/bwm_snake_state.py
+file bwm_snake_sheet1.py /bin/bwm/bwm_snake_sheet1.py
+file bwm_snake_sheet2.py /bin/bwm/bwm_snake_sheet2.py
+file bwm_snake_logic.py /bin/bwm/bwm_snake_logic.py
+file bwm_snake_step.py /bin/bwm/bwm_snake_step.py
+file bwm_snake_ui1.py /bin/bwm/bwm_snake_ui1.py
+file bwm_snake_ui2.py /bin/bwm/bwm_snake_ui2.py
+file bwm_launcher.py /bin/bwm/bwm_launcher.py
+file bwm_settings.py /bin/bwm/bwm_settings.py
+folder /etc/share/applications
+file bwm_files.desktop /etc/share/applications/bwm_files.desktop
+file bwm_help.desktop /etc/share/applications/bwm_help.desktop
+file bwm_settings.desktop /etc/share/applications/bwm_settings.desktop
+file bwm_snake.desktop /etc/share/applications/bwm_snake.desktop
+file bwm_status.desktop /etc/share/applications/bwm_status.desktop
+file bwm_config.py /bin/bwm/bwm/config.py
+folder /usr/share/sounds
+file bwm_alarm.wav /usr/share/sounds/bwm_alarm.wav
+file bwm_timer.wav /usr/share/sounds/bwm_timer.wav
+file bwm_notification.wav /usr/share/sounds/bwm_notification.wav
+file bwm___init__.py /bin/bwm/bwm/__init__.py
+file bwm_core.py /bin/bwm/bwm/core.py
+file bwm_actions.py /bin/bwm/bwm/actions.py
+file bwm_widgets.py /bin/bwm/bwm/widgets.py
+file bwm_renderer.py /bin/bwm/bwm/renderer.py
+file bwm_lock.py /bin/bwm/bwm/lock.py
+file bwm_help.py /bin/bwm/bwm_help.py

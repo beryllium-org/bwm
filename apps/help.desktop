@@ -1,0 +1,8 @@
+# Help — install to /etc/share/applications/help.desktop
+[Desktop Entry]
+Type=Application
+Name=Help
+Exec=bwm_help
+Icon=help
+X-BWM-Input=directional+ok
+Categories=Utility
